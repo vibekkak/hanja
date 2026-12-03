@@ -1,0 +1,38 @@
+{
+ "name": "한자랑 놀자!",
+ "short_name": "한자랑 놀자",
+ "lang": "ko",
+ "dir": "ltr",
+ "description": "어린이 한자 공부 (6급~3급 연습)",
+ "id": "./",
+ "start_url": "./",
+ "scope": "./",
+ "display": "fullscreen",
+ "display_override": [
+  "fullscreen",
+  "standalone"
+ ],
+ "orientation": "any",
+ "background_color": "#1F5AA6",
+ "theme_color": "#1F5AA6",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
